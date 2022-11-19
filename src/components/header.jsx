@@ -4,7 +4,7 @@ import React from 'react';
 function Header() {
     return (
       <div className="header">
-      <h1>HI</h1>
+      <h1>HII</h1>
       </div>
     );
   }
