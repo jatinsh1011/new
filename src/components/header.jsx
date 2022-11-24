@@ -3,7 +3,7 @@ import React from 'react';
 
 function Header() {
     return (
-      <div classNameName="header">
+      <div className="header">
       <nav className="navbar navbar-expand-lg bg-light">
   <div className="container-fluid">
     <a className="navbar-brand" href="#">Navbar</a>
